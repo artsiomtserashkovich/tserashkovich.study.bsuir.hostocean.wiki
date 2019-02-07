@@ -7,6 +7,7 @@
   - [Features]()
 
 **Development**
+  - [Helping development materials](/ArtemTereshkovich/HostOcean/wiki/Materials-for-development)
 
 **Technical Architecture**
 
