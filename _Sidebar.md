@@ -3,7 +3,7 @@
 
 **Business Overview**
   - [Glossary]()
-  - [Vision]()
+  - [Vision](/ArtemTereshkovich/HostOcean/wiki/Vision)
   - [Features]()
 
 **Development**
