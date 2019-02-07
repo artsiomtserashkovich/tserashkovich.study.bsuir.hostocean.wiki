@@ -1,4 +1,9 @@
-Meeting Notes
-Business Overview
-Development
-Technical Architecture
+* Meeting Notes
+  (1. 07.02 part 1 - Discussed about)[] 
+
+* Business Overview
+  (1. Glossary)[]
+  (2. Vision)[]
+  (3. Features)[]
+* Development
+* Technical Architecture
