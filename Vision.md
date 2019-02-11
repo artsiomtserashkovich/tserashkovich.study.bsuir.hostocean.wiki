@@ -23,9 +23,11 @@ Our product helps to keep everything in one place and also to avoid various disp
 In the perspective, this product can be included in the [BSUIR integrated information system](https://iis.bsuir.by/). But for now, it is independent and totally self-contained
 ## 4.3	Needs and Features
 A brief description of the planned main needs and features
+
 | Need | Priority| Features|
 |-|-|-|
 | Personal cabinet | High | Ability to create and edit an account in the system | 
 |Queue management functional|High|The implementation of the functionality described in SRS|
 |Group schedule integration into the system|Medium|Integration schedule from IIS|
-|Several types of accounts|Low|For example, for elders(starost) and teachers|
+|Several types of accounts|Medium|For example, for elders(starost) and teachers|
+|Integration in IIS|Very Low|Fully integration in integrated information system|
