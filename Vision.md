@@ -1,4 +1,4 @@
-### 1.  Introduction
+###  1.  Introduction
 
 ### 2.  Positioning
 ## 2.1  Problem Statement
