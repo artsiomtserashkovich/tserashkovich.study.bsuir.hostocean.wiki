@@ -21,7 +21,7 @@ Our product helps to keep everything in one place and also to avoid various disp
 # 4.	Product Overview
 ## 4.1	Product Perspective
 In the perspective, this product can be included in the [BSUIR integrated information system](https://iis.bsuir.by/). But for now, it is independent and totally self-contained
-## 4.3	Needs and Features
+## 4.2	Needs and Features
 A brief description of the planned main needs and features
 
 | Need | Priority| Features|
