@@ -3,15 +3,23 @@ HoSTOcean is a website that provides BSUIR students with an opportunity to take 
 # 2.  Positioning
 ## 2.1  Problem Statement
 When students try to take a turn for laboratory work, many controversial issues arise. Main problems are arguments who is the first and to how to organize this process. HoSTOcean solves these problems.
+
 HoSTOcean provides a convenient environment where each student has his own personal account, which is his identifier in the queue. Each lesson has its own separate queue. A student can take a queue only at a certain time. The queue is formed based on the time when the student join the list. 
 ## 2.2	Product Position Statement
+HoSTOcean is a product for students who have big problems in organizing a queue for labs. HoSTOcean is a web site that provides a comfortable environment that resolves disputes in queuing up for laboratory work.
+ 
+Unlike social networks, this site provides students with a convenient environment, and also frees social networks from solving these issues.
+
+Our product helps to keep everything in one place and also to avoid various disputes.
 
 # 3.	Stakeholder Descriptions
-## 3.1	Stakeholder Summary
-## 3.2	User Environment
+| Name | Description| Responsibilities |
+| ---- | -----------|------------------|
+| Students | Students of the Belarusian State University of Informatics and Radioelectronics, in particular, students of the group № 650502. As well as students who have a fairly large amount of laboratory work. | Fully support the developers. |
+| SDaTT course teachers |Software Development and Testing Technologies course teachers| Have a personal interest in developing the skills of students who develop this site. |
 
 # 4.	Product Overview
 ## 4.1	Product Perspective
+In the future, this product can be included in the [BSUIR integrated information system](https://iis.bsuir.by/)
 ## 4.2	Assumptions and Dependencies
 ## 4.3	Needs and Features
-## 4.4	Alternatives and Competition
