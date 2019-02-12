@@ -18,7 +18,7 @@
 ## Event alert
 [Create mechanism of event alert.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-mechanism-of-event-alert.) Notify users about the imminent start of the event through the email.
 ## Subject profile
-[Create subject profile.]() On page display general information about the subject and teachers who lead it. If teacher has account in system enable to go to it's personal page. Also give opportunity to leave comment on subject page and like it.
+[Create subject profile.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-subject-profile.) On page display general information about the subject and teachers who lead it. If teacher has account in system enable to go to it's personal page. Also give opportunity to leave comment on subject page and like it.
 ## Statistics mechanism
 [Collect statistics about the user and the lesson.]() Think about in what way it will be. Provide the ability for the user to display this information on a personal page, as well as display general statistics on the lesson page.
 
