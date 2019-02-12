@@ -4,7 +4,7 @@
 3. [Create several types of special account for elders and teachers.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-several-types-of-special-account-for-elders-and-teachers.) Consider a mechanism for obtaining a special account status. Point in personal page membership in this special account. For teachers give ability to post ads on it's personal page
 4. [Provide access to schedule information and group lists.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Provide-access-to-schedule-information-and-group-lists.) Ability to search schedule by group and lesson. Also in group lists point name of elder. It's desirable get information from [BSUIR IIS](https://iis.bsuir.by/).
 5. [Create a mechanism to take a queue.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-a-mechanism-to-take-a-queue.) Create separate page for this event only for certain group. Enable user to take a queue, take a queue for another person and the opportunity to change it with another person. 
-6. [Create a group chat on event page.]() Give opportunity to user to communicate on queue page. 
+6. [Create a group chat on event page.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-a-group-chat-on-event-page.) Give opportunity to user to communicate on queue page. 
 7. [Give opportunity for elders choose time of beginning of the event.]() Provide opportunity only for elders.
 8. [Create mechanism of event alert.]() Notify users about the imminent start of the event through the email.
 9. [Create subject profile.]() On page display general information about the subject and teachers who lead it. If teacher has account in system enable to go to it's personal page. Also give opportunity to leave comment on subject page and like it.
