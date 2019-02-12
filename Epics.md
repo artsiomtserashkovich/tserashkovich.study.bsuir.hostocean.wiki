@@ -14,7 +14,7 @@
 ## Group chat
 [Create a group chat on event page.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-a-group-chat-on-event-page.) Give opportunity to user to communicate on queue page. 
 ## Elder feature
-[Give opportunity for elders choose time of beginning of the event.]() Provide opportunity only for elders.
+[Give opportunity for elders choose time of beginning of the event.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Give-opportunity-for-elders-choose-time-of-beginning-of-the-event.) Provide opportunity only for elders.
 ## Event alert
 [Create mechanism of event alert.]() Notify users about the imminent start of the event through the email.
 ## Subject profile
