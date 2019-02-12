@@ -3,8 +3,6 @@
 [Create social-network functionality for user identification.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-social-network-functionality-for-user-identification.) Provide user with the ability to register, authorize and keep personal page. 
 ## User personal page editing ability
 [Create a convenient interface for editing personal page.]() Editing page includes ability to change name, avatar, status(like in vk) and personal information. 
-
-
 ## Communication ability
 [Create ability for users to communicate.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-ability-for-users-to-communicate.) Provide user with the ability to communicate with other users (send personal messages).
 ## User types of account
