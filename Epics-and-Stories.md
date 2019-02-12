@@ -1,11 +1,13 @@
 # Epics and Stories of the project
-## 1. User identification
-* Registration.
-* Authorization.
-* Personal page.
-* Editing personal page
-* Several types of accounts (for example, for elders and teachers).
-* Account type provisioning mechanism.
+## Epic bodies of work:
+###  1. Create social-network functionality for user identification and communication. Provide user with the ability to register, authorize, personal page and the ability to communicate with other users. Create a convenient interface for editing personal page. Editing page includes the ability to change name, avatar, status(like in vk) and personal information. 
+###  2. Get university data
+###  3. Take a queue functional
+###  4. Event alert
+###  5. User statistics
+###  6. Laboratory work profile
+###  7. Group chat
+
 ## 2. Get university data
 * Search schedule by groups.
 * Search schedule by lesson.
