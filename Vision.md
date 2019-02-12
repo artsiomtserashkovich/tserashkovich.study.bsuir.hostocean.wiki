@@ -18,16 +18,5 @@ Our product helps to keep everything in one place and also to avoid various disp
 | Students | Students of the Belarusian State University of Informatics and Radioelectronics, in particular, students of the group № 650502. As well as students who have a fairly large amount of laboratory work. | Fully support the developers. |
 | SDaTT course teachers |Software Development and Testing Technologies course teachers| Have a personal interest in developing the skills of students who develop this site. |
 
-# 4.	Product Overview
-## 4.1	Product Perspective
+# 4.  Product Perspective
 In the perspective, this product can be included in the [BSUIR integrated information system](https://iis.bsuir.by/). But for now, it is independent and totally self-contained
-## 4.2	Needs and Features
-A brief description of the planned main needs and features
-
-| Need | Priority| Features|
-|-|-|-|
-| Personal cabinet | High | Ability to create and edit an account in the system | 
-|Queue management functional|High|The implementation of the functionality described in SRS|
-|Group schedule integration into the system|Medium|Integration schedule from IIS|
-|Several types of accounts|Medium|For example, for elders(starost) and teachers|
-|Integration in IIS|Very Low|Fully integration in integrated information system|
