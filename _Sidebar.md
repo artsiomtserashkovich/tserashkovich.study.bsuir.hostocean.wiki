@@ -4,7 +4,6 @@
   - [11.02 Back-end Architecture meeting](/ArtemTereshkovich/HostOcean/wiki/11.02-Back-end-Architecture-meeting)
  
 **Business Overview**
-  - [Glossary]()
   - [Vision](/ArtemTereshkovich/HostOcean/wiki/Vision)  
   - [Epics](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics)
   - [Features]()
