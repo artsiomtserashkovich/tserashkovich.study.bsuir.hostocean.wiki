@@ -1,7 +1,10 @@
-# Epic bodies of work:
-1. [Create social-network functionality for user identification.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-social-network-functionality-for-user-identification.) Provide user with the ability to register, authorize, personal page. Create a convenient interface for editing personal page. Editing page includes ability to change name, avatar, status(like in vk) and personal information. 
-2. [Create ability for users to communicate.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-ability-for-users-to-communicate.) Provide user with the ability to communicate with other users (send personal messages).
-3. [Create several types of special account for elders and teachers.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-several-types-of-special-account-for-elders-and-teachers.) Consider a mechanism for obtaining a special account status. Point in personal page membership in this special account. For teachers give ability to post ads on it's personal page
+# User account creation:
+* [Create social-network functionality for user identification.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-social-network-functionality-for-user-identification.) Provide user with the ability to register, authorize, personal page. Create a convenient interface for editing personal page. Editing page includes ability to change name, avatar, status(like in vk) and personal information. 
+* [Create ability for users to communicate.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-ability-for-users-to-communicate.) Provide user with the ability to communicate with other users (send personal messages).
+* [Create several types of special account for elders and teachers.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-several-types-of-special-account-for-elders-and-teachers.) Consider a mechanism for obtaining a special account status. Point in personal page membership in this special account. For teachers give ability to post ads on it's personal page
+
+
+
 4. [Provide access to schedule information and group lists.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Provide-access-to-schedule-information-and-group-lists.) Ability to search schedule by group and lesson. Also in group lists point name of elder. It's desirable get information from [BSUIR IIS](https://iis.bsuir.by/).
 5. [Create a mechanism to take a queue.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-a-mechanism-to-take-a-queue.) Create separate page for this event only for certain group. Enable user to take a queue, take a queue for another person and the opportunity to change it with another person. 
 6. [Create a group chat on event page.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-a-group-chat-on-event-page.) Give opportunity to user to communicate on queue page. 
