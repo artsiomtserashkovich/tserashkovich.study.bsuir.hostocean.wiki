@@ -7,7 +7,7 @@
   - [Glossary]()
   - [Vision](/ArtemTereshkovich/HostOcean/wiki/Vision)
   - [Features]()
-  - [Epics and Stories](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics-and-Stories)
+  - [Epics and Stories](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics)
 
 **Development**
   - [Helping development materials](/ArtemTereshkovich/HostOcean/wiki/Materials-for-development)
