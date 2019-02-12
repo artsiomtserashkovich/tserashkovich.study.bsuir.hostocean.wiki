@@ -16,7 +16,7 @@
 ## Elder feature
 [Give opportunity for elders choose time of beginning of the event.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Give-opportunity-for-elders-choose-time-of-beginning-of-the-event.) Provide opportunity only for elders.
 ## Event alert
-[Create mechanism of event alert.]() Notify users about the imminent start of the event through the email.
+[Create mechanism of event alert.](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-mechanism-of-event-alert.) Notify users about the imminent start of the event through the email.
 ## Subject profile
 [Create subject profile.]() On page display general information about the subject and teachers who lead it. If teacher has account in system enable to go to it's personal page. Also give opportunity to leave comment on subject page and like it.
 ## Statistics mechanism
