@@ -1,4 +1,4 @@
-# As a user of web-site, I want to ability to create account. So I can use all usability of web-site. 
+# As a user of web-site, I want to ability to create account. So I can get all usability of web-site. 
 
 ### Acceptance criteria:
 * Ability to register
