@@ -3,3 +3,6 @@ It's unique user of site which identified in system.
 
 ## Queue 
 It's a table of student which consist of serial number, on one cell, and student names, on other cell. Serial number it's number which point turn student in handover of laboratory work. Name of student identifies student in list.
+
+## Take a queue 
+it's a process of filling of queue. This process happens in definite time, which choose by elder  
