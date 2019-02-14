@@ -59,7 +59,7 @@
 
 ### Acceptance criteria:
 * Ability to change personal information (name, surname, group number and password)
-* Add button for starting of edit
+* Add button for starting of edit in personal page
 
 ### Definition of Done:
 * Passes all required test
