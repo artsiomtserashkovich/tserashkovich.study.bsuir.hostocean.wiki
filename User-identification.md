@@ -43,9 +43,6 @@
 * Add field for surname
 * Add filed for group number
 * Add filed for current time 
-* Add table for list of actual lab works 
-* Add checkbox for all elements of table
-* Add button for taking queue
 
 
 ### Definition of Done:
