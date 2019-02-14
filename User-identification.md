@@ -55,10 +55,11 @@
 ### Mockups:
 
 
-# As a user of web-site, I want to ability to edit personal page.
+# As a user of web-site, I want to have ability to edit personal page. So I can edit my personal information.
 
 ### Acceptance criteria:
-* Ability  to edit personal page
+* Ability to change personal information (name, surname, group number and password)
+* Add button for starting of edit
 
 ### Definition of Done:
 * Passes all required test
