@@ -5,6 +5,7 @@
  
 **Business Overview**
   - [Vision](/ArtemTereshkovich/HostOcean/wiki/Vision)  
+  - [Glossary](https://github.com/ArtemTereshkovich/HostOcean/wiki/Glossary)
   - [Epics](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics)
   - [Features]()
 
