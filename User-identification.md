@@ -35,7 +35,7 @@
 
 
 
-# As a user of web-site, I want to have personal page. So I have ability to take a queue and get all personal information.
+# As a user of web-site, I want to have personal page. So I have ability to get all personal information.
 
 ### Acceptance criteria:
 * Ability keep personal page
