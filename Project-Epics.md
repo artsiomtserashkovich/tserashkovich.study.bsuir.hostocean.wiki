@@ -29,6 +29,7 @@ Create a ability to take a queue. Create separate page for this event only for c
 !!! - - - - PLEASE ADD SOME DESCRIPTION
 
 [User stories for this epic](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 -
 -
 -
