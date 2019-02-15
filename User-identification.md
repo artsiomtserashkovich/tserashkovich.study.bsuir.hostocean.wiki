@@ -1,4 +1,4 @@
-# As a user of web-site, I want to ability to create account. So I can get all usability of web-site. 
+# As a user of web-site, I want to create my own account. So I can get access to the main functionality of the web-site.
 
 ### Acceptance criteria:
 * Ability to register
@@ -18,7 +18,7 @@
 
 
 
-# As a user of web-site, I want to ability to authorize. So I can log in web-site and get all information.
+# As a user of web-site, I want to have ability to authorize. So I can log in web-site and get all information.
 
 ### Acceptance criteria:
 * Ability to authorize
@@ -52,7 +52,7 @@
 ### Mockups:
 
 
-# As a user of web-site, I want to have ability to edit personal page. So I can edit my personal information.
+# As a user of web-site, I want to have ability to edit personal page. So I can change my personal information.
 
 ### Acceptance criteria:
 * Ability to change personal information (name, surname, group number and password)
