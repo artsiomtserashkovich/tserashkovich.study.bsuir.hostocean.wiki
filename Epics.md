@@ -1,7 +1,7 @@
 # Epic body of work:
 ## [User identification](https://github.com/ArtemTereshkovich/HostOcean/wiki/User-identification)
 Create mechanisms for user identification. Provide user with the ability to register, authorize and keep personal page.  
-## [User types of account](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-several-types-of-special-account-for-elders-and-teachers.) 
+## [User types of account](Create-several-types-of-special-account-for-headmans-of-groups-and-teachers.) 
 Create special account for elders. Consider a mechanism for obtaining a special account status. Point in personal page membership in this special account.
 ## [Schedule and group data](https://github.com/ArtemTereshkovich/HostOcean/wiki/Provide-access-to-schedule-information-and-group-lists.)
 Provide access to schedule information and group lists. Ability to search schedule by group and lesson. Also in group lists point name of elder. It's desirable get information from [BSUIR IIS](https://iis.bsuir.by/).
