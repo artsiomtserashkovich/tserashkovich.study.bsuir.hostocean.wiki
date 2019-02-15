@@ -9,6 +9,6 @@ As a user of web-site, I want to see schedule. So I may get more information abo
 As a user of web-site I can take a queue for labwork.
 As a user of web-site I can swap places in queue with another user. 
 ## [Event alert](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-mechanism-of-event-alert.)
-As user I want to recieve alert about the imminent start of the event through the email.
+As user I want to receive notifications about the upcoming event through the email.
 ## [Statistics mechanism](https://github.com/ArtemTereshkovich/HostOcean/wiki/Collect-statistics-about-the-user-and-the-lesson.)
 As a user of web-site, I want to look up subjects statistics.
