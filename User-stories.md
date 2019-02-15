@@ -1,6 +1,6 @@
 # User stories:
 ## [User identification](https://github.com/ArtemTereshkovich/HostOcean/wiki/User-identification)
-As a user of web-site, I want to create my own account. So I can get all usability of web-site.
+As a user of web-site, I want to create my own account. So I can get access to the main functionality of the web-site.
 ## [User types of account](https://github.com/ArtemTereshkovich/HostOcean/wiki/Create-several-types-of-special-account-for-elders-and-teachers.) 
 As a headman of a group or teacher, I want to have special account. So I can manage the process of taking a queue.
 ## [Schedule and group data](https://github.com/ArtemTereshkovich/HostOcean/wiki/Provide-access-to-schedule-information-and-group-lists.)
