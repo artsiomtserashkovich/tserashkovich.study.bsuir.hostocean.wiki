@@ -1,4 +1,4 @@
-As a user of web-site, I want to ability look up schedule. So I may get more information about laboratory works.
+As a user of web-site, I want to have ability to look up schedule. So I may get more information about laboratory works.
 
 ### Acceptance criteria:
 * Ability to search by group
