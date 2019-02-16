@@ -15,4 +15,6 @@
 
 ### Mockups: 
 
+![](https://psv4.userapi.com/c848436/u209976673/docs/d3/4cfeefcb9aeb/List.png?extra=LxauWlmSAaPvAPL2I6ynSrA2kkbcuV0R6NWc4A1mHsU7kjdvaPa0yNr8e08nhzm_Kz9ABzMtpXr_tQ0uOdYngty92nv8_4-_EhiXFaRC8BwuLJDaB2VyHFJPLG8aXXcTjjWGOEnni5HNRgm8-g5U-BA)
+
 
