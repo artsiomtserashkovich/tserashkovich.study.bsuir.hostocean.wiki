@@ -1,4 +1,4 @@
-# User stories for project
+# User stories
 
 ## User identification
 ### 1. As user, I want to create account, so I can get access to the main functionality of the HoSTOCean.
