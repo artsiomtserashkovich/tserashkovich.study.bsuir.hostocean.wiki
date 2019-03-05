@@ -13,10 +13,7 @@ This user story provide user with ability to create own account. User must to fi
 * Passes all required test
 * Approval from develop team
 * Approval from BA
-
-
-
-
+![register](https://psv4.userapi.com/c848436/u209976673/docs/d4/d01165816fd2/sing_up.png?extra=-Z_ubKin6vtAMFDIKyhfV6LPCVsypGtwS9tnPd0cVXfrbaKC7DOc4hKmiiC4xDUUlF90ifzY5uzG6LR2b-UPSaha0Z0sctheVqGND3UtZgs3Fy8OVNQTQm-Ow9LLIM1XxEyaZQOudqvX6W7mkQywBoWT)
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
 
 This user story provide user with ability to sign in account. User must to fill username and password to sign in.
@@ -29,12 +26,7 @@ This user story provide user with ability to sign in account. User must to fill 
 * Passes all required test
 * Approval from develop team
 * Approval from BA
-
-
-
-
-
-
+![login](https://psv4.userapi.com/c848436/u209976673/docs/d1/c953b165dd78/sing_in.png?extra=oW9tBGyLzw6WkCUIf3MlvMKg-YbvhV9bJTiADCIVct6QEM9k6eCHHIsGttNBMPEdkkwjUhyJylTF-sFJ8LatQfUwr9ppqJ6qrBFx-pk3yXnS1H0m_F1rRfCFCEAZXT6rYYY8hFW9SCfNCuJvGJuWkIhA)
 ### 3. As authorized user, I want to have profile, so HoSTOcean can keep information about me.
 
 This user story provide user with ability to get all personal information. This profile keep name, surname, group number and etc.
@@ -62,7 +54,7 @@ This user story provide user with ability to change personal information in prof
 * Approval from develop team
 * Approval from BA
 
-
+![edit](https://psv4.userapi.com/c848436/u209976673/docs/d3/b20ae828b7f8/Setting.png?extra=YXLIJ4BLm7g-fbJ1puhkQ2s4GOP0Q-Bn5ZRFgLLeexft7E1SIc-X9EvD-kTstbA3h9QMKUvX_CCUZF_OKsCqgivJiu5HUGbxjynUmiXni0Cj9nEzeSAGPnbKo__AUHTeEFYirQ7vJgXvemJhE8Gr7Svb)
 
 
 ## Timetable of laboratory work for group and subgroup
