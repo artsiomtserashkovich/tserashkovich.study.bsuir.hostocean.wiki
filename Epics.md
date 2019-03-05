@@ -1,8 +1,6 @@
 # Epic body of work:
 ## User identification
 Create mechanisms for user identification. Provide user with the ability to register, authorize and keep personal page.  
-## _User types of account_
-_Create special account for elders. Consider a mechanism for obtaining a special account status. Point in personal page membership in this special account._
 ## Schedule and group data
 Provide access to schedule information and group lists. Ability to search schedule by group and lesson. Also in group lists point name of elder. It's desirable get information from [BSUIR IIS](https://iis.bsuir.by/).
 ## Take queue mechanism
