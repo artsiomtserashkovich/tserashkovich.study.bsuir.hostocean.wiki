@@ -15,6 +15,9 @@ This user story provide user with ability to create own account. User must to fi
 * Approval from BA
 
 ![](https://psv4.userapi.com/c848436/u209976673/docs/d4/ca406bd5a299/sing_up.png?extra=WqBKTMbxZKjlLzR_VIwLKHTM8zkCT_hByYlj1i0qihccS-XJWhz_uIjNLQgEbfd9-zA0NzyWTU3oBVnD5U4h_g9A5gmMOOs5yRR8Pk0J9sTyXe5FN3r9FZuUUNK40oH6kKlHV9qgEwPP3Nxx2I5nz2k)
+
+Story points: 8
+
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
 
 This user story provide user with ability to sign in account. User must to fill username and password to sign in.
@@ -28,6 +31,9 @@ This user story provide user with ability to sign in account. User must to fill 
 * Approval from develop team
 * Approval from BA
 ![login](https://psv4.userapi.com/c848436/u209976673/docs/d1/c953b165dd78/sing_in.png?extra=oW9tBGyLzw6WkCUIf3MlvMKg-YbvhV9bJTiADCIVct6QEM9k6eCHHIsGttNBMPEdkkwjUhyJylTF-sFJ8LatQfUwr9ppqJ6qrBFx-pk3yXnS1H0m_F1rRfCFCEAZXT6rYYY8hFW9SCfNCuJvGJuWkIhA)
+
+Story points: 13
+
 ### 3. As authorized user, I want to have profile, so HoSTOcean can keep information about me.
 
 This user story provide user with ability to get all personal information. This profile keep name, surname, group number and etc.
@@ -40,7 +46,7 @@ This user story provide user with ability to get all personal information. This 
 * Approval from develop team
 * Approval from BA
 
-
+Story points: 5
 
 
 ### 4. As authorized user, I want to edit my profile, so I can change information about me.
@@ -56,6 +62,8 @@ This user story provide user with ability to change personal information in prof
 * Approval from BA
 
 ![edit](https://psv4.userapi.com/c848436/u209976673/docs/d3/b20ae828b7f8/Setting.png?extra=YXLIJ4BLm7g-fbJ1puhkQ2s4GOP0Q-Bn5ZRFgLLeexft7E1SIc-X9EvD-kTstbA3h9QMKUvX_CCUZF_OKsCqgivJiu5HUGbxjynUmiXni0Cj9nEzeSAGPnbKo__AUHTeEFYirQ7vJgXvemJhE8Gr7Svb)
+
+Story points: 8
 
 
 ## Timetable of laboratory work for group and subgroup
@@ -73,7 +81,7 @@ This user story provide user with ability to get schedule information.
 * Approval from BA
 
 
-
+Story points: 34
 
 
 ### 2. As authorized user, I want to look up schedule of subgroup's laboratory work for a certain period, so I was aware of the upcoming laboratory work.
@@ -89,7 +97,7 @@ This user story provide user with ability to get subgroup schedule information.
 * Approval from BA
 
 
-
+Story points: 8
 
 
 ## Queuing up for laboratory work
@@ -106,7 +114,7 @@ This user story provide user with ability to be aware about available queue.
 * Approval from BA
 
 
-
+Story points: 5
 
 
 
@@ -124,7 +132,7 @@ This user story provide user with ability to take a queue.
 
 
 
-
+Story points: 21
 
 
 ### 3. As authorized user, I want to see my place and other users in queue, so I was aware of my and other users place.
@@ -142,7 +150,7 @@ This user story provide user with ability to see queue information.
 
 
 
-
+Story points: 8
 
 
 ## Queue statistic
@@ -160,6 +168,6 @@ This user story provide user with ability to see statistic.
 * Approval from BA
 
 
-
+Story points: 13
 
 
