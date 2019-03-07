@@ -13,7 +13,8 @@ This user story provide user with ability to create own account. User must to fi
 * Passes all required test
 * Approval from develop team
 * Approval from BA
-![register](https://psv4.userapi.com/c848436/u209976673/docs/d4/d01165816fd2/sing_up.png?extra=-Z_ubKin6vtAMFDIKyhfV6LPCVsypGtwS9tnPd0cVXfrbaKC7DOc4hKmiiC4xDUUlF90ifzY5uzG6LR2b-UPSaha0Z0sctheVqGND3UtZgs3Fy8OVNQTQm-Ow9LLIM1XxEyaZQOudqvX6W7mkQywBoWT)
+
+![](https://psv4.userapi.com/c848436/u209976673/docs/d4/ca406bd5a299/sing_up.png?extra=WqBKTMbxZKjlLzR_VIwLKHTM8zkCT_hByYlj1i0qihccS-XJWhz_uIjNLQgEbfd9-zA0NzyWTU3oBVnD5U4h_g9A5gmMOOs5yRR8Pk0J9sTyXe5FN3r9FZuUUNK40oH6kKlHV9qgEwPP3Nxx2I5nz2k)
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
 
 This user story provide user with ability to sign in account. User must to fill username and password to sign in.
