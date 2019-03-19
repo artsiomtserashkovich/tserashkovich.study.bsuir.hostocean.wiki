@@ -19,7 +19,7 @@ This user story provide user with ability to create own account. User must to fi
 Story points: 8
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
@@ -37,7 +37,7 @@ This user story provide user with ability to sign in account. User must to fill 
 ![login](https://psv4.userapi.com/c848436/u209976673/docs/d1/c953b165dd78/sing_in.png?extra=oW9tBGyLzw6WkCUIf3MlvMKg-YbvhV9bJTiADCIVct6QEM9k6eCHHIsGttNBMPEdkkwjUhyJylTF-sFJ8LatQfUwr9ppqJ6qrBFx-pk3yXnS1H0m_F1rRfCFCEAZXT6rYYY8hFW9SCfNCuJvGJuWkIhA)
 
 Status:
-Back - Done
+Back - Done;
 Front - Done
 
 Story points: 13
@@ -55,7 +55,7 @@ This user story provide user with ability to get all personal information. This 
 * Approval from BA
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 
@@ -78,7 +78,7 @@ This user story provide user with ability to change personal information in prof
 
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 Story points: 8
@@ -99,7 +99,7 @@ This user story provide user with ability to get schedule information.
 * Approval from BA
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 Story points: 34
@@ -119,7 +119,7 @@ This user story provide user with ability to get subgroup schedule information.
 
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 Story points: 8
@@ -179,7 +179,7 @@ This user story provide user with ability to see queue information.
 * Approval from BA
 
 Status:
-Back - In Progress
+Back - Done;
 Front - In Progress
 
 Story points: 8
@@ -200,7 +200,7 @@ This user story provide user with ability to see statistic.
 * Approval from BA
 
 Status:
-Back - In Progress
+Back - In Progress;
 Front - In Progress
 
 Story points: 13
