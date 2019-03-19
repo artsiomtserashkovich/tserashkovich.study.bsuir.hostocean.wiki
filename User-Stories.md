@@ -18,6 +18,10 @@ This user story provide user with ability to create own account. User must to fi
 
 Story points: 8
 
+Status:
+Back - In Progress
+Front - In Progress
+
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
 
 This user story provide user with ability to sign in account. User must to fill username and password to sign in.
@@ -32,6 +36,10 @@ This user story provide user with ability to sign in account. User must to fill 
 * Approval from BA
 ![login](https://psv4.userapi.com/c848436/u209976673/docs/d1/c953b165dd78/sing_in.png?extra=oW9tBGyLzw6WkCUIf3MlvMKg-YbvhV9bJTiADCIVct6QEM9k6eCHHIsGttNBMPEdkkwjUhyJylTF-sFJ8LatQfUwr9ppqJ6qrBFx-pk3yXnS1H0m_F1rRfCFCEAZXT6rYYY8hFW9SCfNCuJvGJuWkIhA)
 
+Status:
+Back - Done
+Front - Done
+
 Story points: 13
 
 ### 3. As authorized user, I want to have profile, so HoSTOcean can keep information about me.
@@ -45,6 +53,11 @@ This user story provide user with ability to get all personal information. This 
 * Passes all required test
 * Approval from develop team
 * Approval from BA
+
+Status:
+Back - In Progress
+Front - In Progress
+
 
 Story points: 5
 
@@ -63,6 +76,11 @@ This user story provide user with ability to change personal information in prof
 
 ![edit](https://psv4.userapi.com/c848436/u209976673/docs/d3/b20ae828b7f8/Setting.png?extra=YXLIJ4BLm7g-fbJ1puhkQ2s4GOP0Q-Bn5ZRFgLLeexft7E1SIc-X9EvD-kTstbA3h9QMKUvX_CCUZF_OKsCqgivJiu5HUGbxjynUmiXni0Cj9nEzeSAGPnbKo__AUHTeEFYirQ7vJgXvemJhE8Gr7Svb)
 
+
+Status:
+Back - In Progress
+Front - In Progress
+
 Story points: 8
 
 
@@ -80,6 +98,9 @@ This user story provide user with ability to get schedule information.
 * Approval from develop team
 * Approval from BA
 
+Status:
+Back - In Progress
+Front - In Progress
 
 Story points: 34
 
@@ -97,6 +118,10 @@ This user story provide user with ability to get subgroup schedule information.
 * Approval from BA
 
 
+Status:
+Back - In Progress
+Front - In Progress
+
 Story points: 8
 
 
@@ -113,6 +138,9 @@ This user story provide user with ability to be aware about available queue.
 * Approval from develop team
 * Approval from BA
 
+Status:
+Back - In Progress 50%
+Front - In Progress 50%
 
 Story points: 5
 
@@ -130,7 +158,9 @@ This user story provide user with ability to take a queue.
 * Approval from develop team
 * Approval from BA
 
-
+Status:
+Back - In Progress 70%
+Front - In Progress 70%
 
 Story points: 21
 
@@ -148,7 +178,9 @@ This user story provide user with ability to see queue information.
 * Approval from develop team
 * Approval from BA
 
-
+Status:
+Back - In Progress
+Front - In Progress
 
 Story points: 8
 
@@ -167,6 +199,9 @@ This user story provide user with ability to see statistic.
 * Approval from develop team
 * Approval from BA
 
+Status:
+Back - In Progress
+Front - In Progress
 
 Story points: 13
 
