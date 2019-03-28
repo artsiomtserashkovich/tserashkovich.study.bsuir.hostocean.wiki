@@ -8,6 +8,7 @@
   - [Glossary](https://github.com/ArtemTereshkovich/HostOcean/wiki/Glossary)
   - [Epics](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics)
   - [User stories](https://github.com/ArtemTereshkovich/HostOcean/wiki/User-Stories)
+  - [Architecture solution research](https://github.com/ArtemTereshkovich/HostOcean/wiki/Architecture-solution-research)
   - [Features]()
 
 **Development**
