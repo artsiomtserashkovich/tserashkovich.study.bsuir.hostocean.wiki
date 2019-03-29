@@ -47,7 +47,7 @@
 Валидация запросов с использованием библиотеки FluentValidation.<br/>
 
 ## 6. Структурную схема приложения
-![alt text](https://pp.userapi.com/c854428/v854428506/115c4/LBCzc9Fd99k.jpg)
+![alt text](https://i.ibb.co/pKq7Mxs/ToBe.png)
 
 # Архитектура “As Is”:
 
