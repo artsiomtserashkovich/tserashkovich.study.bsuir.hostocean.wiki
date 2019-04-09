@@ -1,5 +1,5 @@
 Controllers
-![](https://i.ibb.co/TqwzdFQ/Controllers.png)
+![](https://i.ibb.co/kxCBdrV/Controllers.png)
 
 Entities
 ![](https://i.ibb.co/4WBw16d/Entities.png)
@@ -9,3 +9,6 @@ Repositories
 
 Infrastructure
 ![](https://i.ibb.co/Jxmp5Tt/Infrastructure.png)
+
+Commands/Queries 
+![](https://i.ibb.co/zRzhqKJ/Handle.png)
