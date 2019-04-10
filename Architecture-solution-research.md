@@ -63,4 +63,10 @@
 ## 1. Сравнение архитектуры «As is» и «To be»
 Архитектуры As Is и To Be получились одинаковыми. Уточнением является добавление SignlaR Hubs в пакет Api для обновления состояния веб-страницы в реальном режиме, а также выделение классов для работы с IIS Bsuir в отдельную библиотеку классов.
 ## 2. Пути улучшения архитектуры
-Существующую архитектуру приложения можно улучшить путем добавления единого слоя для логирования событий.
+Добавить веб-сайт в docker-compose [[HO-27]](https://github.com/ArtemTereshkovich/HostOcean/issues/49)
+<br/>
+Реализовать единый формат для исключений [[HO-46]](https://github.com/ArtemTereshkovich/HostOcean/issues/86)<br/>
+Добавить логирование событий приложения при помощи Kibana и ElasticSearch  [[HO-52]](https://github.com/ArtemTereshkovich/HostOcean/issues/98)
+<br/>
+Поднять IMapper в BaseController [[HO-53]](https://github.com/ArtemTereshkovich/HostOcean/issues/99)
+<br/>
