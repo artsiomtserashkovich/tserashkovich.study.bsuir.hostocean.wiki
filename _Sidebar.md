@@ -9,6 +9,8 @@
   - [Epics](https://github.com/ArtemTereshkovich/HostOcean/wiki/Epics)
   - [User stories](https://github.com/ArtemTereshkovich/HostOcean/wiki/User-Stories)
   - [Architecture solution research](https://github.com/ArtemTereshkovich/HostOcean/wiki/Architecture-solution-research)
+  - [Technical debt](https://github.com/ArtemTereshkovich/HostOcean/wiki/Technical-debt)
+  - [Improvement UX](https://github.com/ArtemTereshkovich/HostOcean/wiki/Improvement-UX)
   - [Features]()
 
 **Development**
