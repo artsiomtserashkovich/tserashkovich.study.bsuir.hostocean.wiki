@@ -11,6 +11,7 @@
   - [Architecture solution research](https://github.com/ArtemTereshkovich/HostOcean/wiki/Architecture-solution-research)
   - [Technical debt](https://github.com/ArtemTereshkovich/HostOcean/wiki/Technical-debt)
   - [Improvement UX](https://github.com/ArtemTereshkovich/HostOcean/wiki/Improvement-UX)
+  - [Pair programming](https://github.com/ArtemTereshkovich/HostOcean/wiki/Pair-programming)
   - [Features]()
 
 **Development**
