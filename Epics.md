@@ -6,4 +6,4 @@ Provide access to schedule information and group lists. Ability to search schedu
 ## Take queue mechanism
 Create a mechanism to take a queue. Create separate page for this event only for certain group. Enable user to take a queue. 
 ## Statistics mechanism
-Collect statistics about the user and the lesson. Think about in what way it will be. Provide the ability for the user to display this information (КТО-НИБУДЬ ВООБЩЕ ПРОЧИТАЛ ЧТО ТУТ НАПИСАНО?) on a personal page, as well as display general statistics on the lesson page.
+Collect statistics about the user and the lesson. Provide the ability for the user to display this information on a personal page, as well as display general statistics on the lesson page.
