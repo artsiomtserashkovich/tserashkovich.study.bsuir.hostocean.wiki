@@ -27,11 +27,11 @@
 - Использование единой неброской цветовой палитры.
 
 ### Тикеты
-- Добавить темную тему [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
-- Добавить sidebar-меню для мобильных устройств [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
-- Исправить отображение кнопки занятия очереди [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
-- Исправить отображение списка лабораторных работ [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
-- Добавить footer [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
-- Откорректировать цвета иконок [[HO-55]](https://github.com/ArtemTereshkovich/HostOcean/issues/101)
+- Добавить темную тему [[HO-57]](https://github.com/ArtemTereshkovich/HostOcean/issues/107)
+- Добавить sidebar-меню для мобильных устройств [[HO-58]](https://github.com/ArtemTereshkovich/HostOcean/issues/108)
+- Исправить отображение кнопки занятия очереди [[HO-59]](https://github.com/ArtemTereshkovich/HostOcean/issues/109)
+- Исправить отображение списка лабораторных работ [[HO-60]](https://github.com/ArtemTereshkovich/HostOcean/issues/110)
+- Добавить footer [[HO-61]](https://github.com/ArtemTereshkovich/HostOcean/issues/111)
+- Откорректировать цвета иконок [[HO-62]](https://github.com/ArtemTereshkovich/HostOcean/issues/112)
 
 ([Текущие результаты улучшения UX](https://github.com/ArtemTereshkovich/HostOcean/wiki/UX-Improvement-results))
