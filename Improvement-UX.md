@@ -27,3 +27,5 @@
 - Использование единой неброской цветовой палитры.
 
 ### Тикеты
+
+([Текущие результаты улучшения UX](https://github.com/ArtemTereshkovich/HostOcean/wiki/UX-Improvement-results))
