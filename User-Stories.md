@@ -19,8 +19,8 @@ This user story provide user with ability to create own account. User must to fi
 Story points: 8
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 ### 2. As user, I want to sign in web-site, so HoSTOcean can authorize me.
 
@@ -55,8 +55,8 @@ This user story provide user with ability to get all personal information. This 
 * Approval from BA
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 
 Story points: 5
@@ -78,8 +78,8 @@ This user story provide user with ability to change personal information in prof
 
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 Story points: 8
 
@@ -99,8 +99,8 @@ This user story provide user with ability to get schedule information.
 * Approval from BA
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 Story points: 34
 
@@ -119,8 +119,8 @@ This user story provide user with ability to get subgroup schedule information.
 
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 Story points: 8
 
@@ -139,8 +139,8 @@ This user story provide user with ability to be aware about available queue.
 * Approval from BA
 
 Status:
-Back - In Progress 50%
-Front - In Progress 50%
+Back - Done
+Front - Done
 
 Story points: 5
 
@@ -159,8 +159,8 @@ This user story provide user with ability to take a queue.
 * Approval from BA
 
 Status:
-Back - In Progress 70%
-Front - In Progress 70%
+Back - Done
+Front - Done
 
 Story points: 21
 
@@ -204,5 +204,26 @@ Back - In Progress;
 Front - In Progress
 
 Story points: 13
+
+
+## E-mail notification
+### 1. As authorized user, I want to receive newsletter
+
+
+This user story provide user with ability to see statistic.
+
+#### Acceptance criteria:
+* Ability to see user statistic
+
+#### Definition of Done:
+* Passes all required test
+* Approval from develop team
+* Approval from BA
+
+Status:
+Back - Not implemented;
+Front - Done
+
+Story points: 20
 
 
