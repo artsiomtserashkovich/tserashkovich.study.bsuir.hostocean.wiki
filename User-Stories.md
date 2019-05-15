@@ -180,7 +180,7 @@ This user story provide user with ability to see queue information.
 
 Status:
 Back - Done;
-Front - In Progress
+Front - Done
 
 Story points: 8
 
