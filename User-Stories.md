@@ -223,6 +223,6 @@ Status:
 Back - Not implemented;
 Front - Done
 
-Story points: 14
+Story points: 10
 
 
