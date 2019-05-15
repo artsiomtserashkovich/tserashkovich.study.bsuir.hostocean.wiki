@@ -207,10 +207,9 @@ Story points: 13
 
 
 ## E-mail notification
-### 1. As authorized user, I want to receive newsletter
+### 1. As authorized user, I want to receive notification of incoming events.
 
-
-This user story provide user with ability to see statistic.
+This user story provide user ability to get notification when some events incoming.
 
 #### Acceptance criteria:
 * Ability to see user statistic
