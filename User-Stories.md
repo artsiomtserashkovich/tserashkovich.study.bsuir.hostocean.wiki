@@ -200,8 +200,8 @@ This user story provide user with ability to see statistic.
 * Approval from BA
 
 Status:
-Back - In Progress;
-Front - In Progress
+Back - Done;
+Front - Done
 
 Story points: 13
 
