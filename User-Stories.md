@@ -184,6 +184,23 @@ Front - Done
 
 Story points: 8
 
+### 4. As authorized user, I want to exchange my place with other user.
+
+This user story add ability offer other user request to change place in queue.
+
+#### Acceptance criteria:
+* Ability to see queue information
+
+#### Definition of Done:
+* Passes all required test
+* Approval from develop team
+* Approval from BA
+
+Status:
+Back - Done;
+Front - Done
+
+Story points: 20
 
 ## Queue statistic
 ### 1. As authorized user, I want to look up my statistic, so I can understand why I take a bad turn. This statistic contains average place in queue for all time and total amount of taking queue. 
